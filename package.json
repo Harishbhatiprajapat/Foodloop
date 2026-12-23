@@ -1,0 +1,25 @@
+{
+  "name": "foodloop-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FOODLOOP - Zero-Waste Food Sharing & Redistribution Platform",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=@foodloop/web",
+    "dev:api": "npm run dev --workspace=@foodloop/api",
+    "build:web": "npm run build --workspace=@foodloop/web",
+    "build:api": "npm run build --workspace=@foodloop/api",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "clean": "npm run clean --workspaces --if-present"
+  },
+  "devDependencies": {
+    "drizzle-orm": "^0.45.4",
+    "typescript": "^5.4.5"
+  }
+}

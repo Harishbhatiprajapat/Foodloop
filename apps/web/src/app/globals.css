@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 42 35% 97%; /* #faf7f2 warm cream */
+    --foreground: 156 36% 12%; /* #14281f deep forest dark */
+
+    --card: 40 40% 99%; /* crisp cream white card */
+    --card-foreground: 156 36% 12%;
+
+    --popover: 40 40% 99%;
+    --popover-foreground: 156 36% 12%;
+
+    --primary: 152 48% 22%; /* deep rich forest #1d533b */
+    --primary-foreground: 42 40% 96%;
+
+    --secondary: 42 24% 91%; /* muted oatmeal cream */
+    --secondary-foreground: 156 36% 14%;
+
+    --muted: 42 20% 92%;
+    --muted-foreground: 155 12% 40%;
+
+    --accent: 150 35% 88%; /* sage soft wash */
+    --accent-foreground: 152 48% 18%;
+
+    --destructive: 12 76% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 40 18% 86%; /* subtle warm stone */
+    --input: 40 18% 86%;
+    --ring: 152 48% 26%;
+
+    --radius: 0.85rem;
+  }
+
+  .dark {
+    --background: 156 45% 7%;
+    --foreground: 42 30% 93%;
+
+    --card: 156 40% 10%;
+    --card-foreground: 42 30% 93%;
+
+    --popover: 156 40% 10%;
+    --popover-foreground: 42 30% 93%;
+
+    --primary: 150 48% 44%;
+    --primary-foreground: 156 45% 7%;
+
+    --secondary: 156 25% 15%;
+    --secondary-foreground: 42 30% 90%;
+
+    --muted: 156 25% 16%;
+    --muted-foreground: 150 15% 65%;
+
+    --accent: 156 35% 20%;
+    --accent-foreground: 150 48% 75%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 156 25% 18%;
+    --input: 156 25% 18%;
+    --ring: 150 48% 44%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased font-sans selection:bg-forest-200 selection:text-forest-950;
+  }
+  h1, h2, h3, .font-serif-heading {
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* Custom scrollbar matching forest cream */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f4efe4;
+}
+::-webkit-scrollbar-thumb {
+  background: #c8bdab;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a3957f;
+}
+

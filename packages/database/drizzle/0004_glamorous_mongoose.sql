@@ -1,0 +1,7 @@
+ALTER TABLE "ratings_reviews" ADD COLUMN "food_quality_rating" integer;--> statement-breakpoint
+ALTER TABLE "ratings_reviews" ADD COLUMN "pickup_experience_rating" integer;--> statement-breakpoint
+ALTER TABLE "ratings_reviews" ADD COLUMN "delivery_experience_rating" integer;--> statement-breakpoint
+ALTER TABLE "ratings_reviews" ADD COLUMN "updated_at" timestamp with time zone DEFAULT now() NOT NULL;--> statement-breakpoint
+ALTER TABLE "ratings_reviews" ADD CONSTRAINT "ratings_reviews_quality_check" CHECK ("ratings_reviews"."food_quality_rating" IS NULL OR ("ratings_reviews"."food_quality_rating" >= 1 AND "ratings_reviews"."food_quality_rating" <= 5));--> statement-breakpoint
+ALTER TABLE "ratings_reviews" ADD CONSTRAINT "ratings_reviews_pickup_experience_check" CHECK ("ratings_reviews"."pickup_experience_rating" IS NULL OR ("ratings_reviews"."pickup_experience_rating" >= 1 AND "ratings_reviews"."pickup_experience_rating" <= 5));--> statement-breakpoint
+ALTER TABLE "ratings_reviews" ADD CONSTRAINT "ratings_reviews_delivery_experience_check" CHECK ("ratings_reviews"."delivery_experience_rating" IS NULL OR ("ratings_reviews"."delivery_experience_rating" >= 1 AND "ratings_reviews"."delivery_experience_rating" <= 5));
