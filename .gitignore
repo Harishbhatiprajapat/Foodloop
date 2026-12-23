@@ -39,3 +39,10 @@ Thumbs.db
 # Local upload storage fallback
 uploads_storage
 
+
+*.tsbuildinfo
+test-results/
+playwright-report/
+node_modules/
+.next/
+dist/
